@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrument</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://use.typekit.net/bjq8rbe.css">
+
+</head>
+<body>
+
+<div id="header">
+<div id="welcome">Welcome to Earth!</div>
+<div id="intro"><p>drag the images to the box to enjoy the various sounds of earthly things! whether human-made or natural you can explore all this planet has to offer</p></div>
+<button id="closebutton">get started</button>
+</div>
+
+<div id="imagegridheader">
+<div id="airplaneHome"><img id="draggingimage1" src="images/airplane.jpg" draggable="true"></div>
+<div id="bubblesHome"><img id="draggingimage2" src="images/bubbles.jpg" draggable="true"></div>
+<div id="divingHome"><img id="draggingimage3" src="images/diving.jpg" draggable="true"></div>
+<div id="factoryHome"><img id="draggingimage4" src="images/factory.jpg" draggable="true"></div>
+<div id="fieldHome"><img id="draggingimage5" src="images/field.jpg" draggable="true"></div>
+<div id="groceryHome"><img id="draggingimage6" src="images/grocery.jpg" draggable="true"></div>
+<div id="heavyrainHome"><img id="draggingimage7" src="images/heavyrain.jpg" draggable="true"></div>
+<div id="iceskatingHome"><img id="draggingimage8" src="images/iceskating.jpg" draggable="true"></div>
+<div id="jungleHome"><img id="draggingimage9" src="images/jungle.jpg" draggable="true"></div>
+<div id="kitchenHome"><img id="draggingimage10" src="images/kitchen.jpg" draggable="true"></div>
+<div id="playgroundHome"><img id="draggingimage12" src="images/playground.jpg" draggable="true"></div>
+<div id="rainHome"><img id="draggingimage13" src="images/rain.jpg" draggable="true"></div>
+<div id="snowHome"><img id="draggingimage14" src="images/snow.jpg" draggable="true"></div>
+<div id="streamHome"><img id="draggingimage15" src="images/stream.jpg" draggable="true"></div>
+<div id="underwaterHome"><img id="draggingimage16" src="images/underwater.jpg" draggable="true"></div>
+</div>
+
+<div id="drop-zone"></div>
+<p>sounds no longer working? or there's too many?<a href="javascript:window.location.reload();"> restart! </a></p>
+
+<script>
+
+  const popup = document.getElementById('header');
+  const closeBtn = document.getElementById('closebutton');
+
+  closeBtn.addEventListener('click', () => {
+    popup.style.display = 'none';
+  });
+
+  var soundAirplane = new Audio("sounds/airplane.wav");
+  var soundBubbles = new Audio("sounds/bubbles.wav");
+  var soundDiving = new Audio("sounds/diving.wav");
+  var soundFactory = new Audio("sounds/factory.wav");
+  var soundField = new Audio("sounds/field.wav");
+  var soundGrocery = new Audio("sounds/grocerystore.wav");
+  var soundHeavyrain = new Audio("sounds/heavyrain.wav");
+  var soundIceskating = new Audio("sounds/iceskating.wav");
+  var soundJungle = new Audio("sounds/jungle.wav");
+  var soundKitchen = new Audio("sounds/kitchen.wav");
+  var soundPlayground = new Audio("sounds/playground.wav");
+  var soundRain = new Audio("sounds/rain.wav");
+  var soundSnow = new Audio("sounds/snow.wav");
+  var soundStream = new Audio("sounds/stream.wav");
+  var soundUnderwater = new Audio("sounds/underwater.wav");
+
+  var airplane = document.querySelector("#draggingimage1");
+  var bubbles = document.querySelector("#draggingimage2");
+  var diving = document.querySelector("#draggingimage3");
+  var factory = document.querySelector("#draggingimage4");
+  var field = document.querySelector("#draggingimage5");
+  var grocery = document.querySelector("#draggingimage6");
+  var heavyrain = document.querySelector("#draggingimage7");
+  var iceskating = document.querySelector("#draggingimage8");
+  var jungle = document.querySelector("#draggingimage9");
+  var kitchen = document.querySelector("#draggingimage10");
+  var playground = document.querySelector("#draggingimage12");
+  var rain = document.querySelector("#draggingimage13");
+  var snow = document.querySelector("#draggingimage14");
+  var stream = document.querySelector("#draggingimage15");
+  var underwater = document.querySelector("#draggingimage16");
+
+  var dropzone = document.querySelector("#drop-zone");
+
+  var airplaneHome = document.querySelector("#airplaneHome");
+  var bubblesHome = document.querySelector("#bubblesHome");
+  var divingHome = document.querySelector("#divingHome");
+  var factoryHome = document.querySelector("#factoryHome");
+  var fieldHome = document.querySelector("#fieldHome");
+  var groceryHome = document.querySelector("#groceryHome");
+  var heavyrainHome = document.querySelector("#heavyrainHome");
+  var iceskatingHome = document.querySelector("#iceskatingHome");
+  var jungleHome = document.querySelector("#jungleHome");
+  var kitchenHome = document.querySelector("#kitchenHome");
+  var playgroundHome = document.querySelector("#playgroundHome");
+  var rainHome = document.querySelector("#rainHome");
+  var snowHome = document.querySelector("#snowHome");
+  var streamHome = document.querySelector("#streamHome");
+  var underwaterHome = document.querySelector("#underwaterHome");
+
+  var dragged;
+
+  airplane.addEventListener("dragstart", function () {
+    dragged = airplane;
+  });
+  bubbles.addEventListener("dragstart", function () {
+    dragged = bubbles;
+  });
+  diving.addEventListener("dragstart", function () {
+    dragged = diving;
+  });
+  factory.addEventListener("dragstart", function () {
+    dragged = factory;
+  });
+  field.addEventListener("dragstart", function () {
+    dragged = field;
+  });
+  grocery.addEventListener("dragstart", function () {
+    dragged = grocery;
+  });
+  heavyrain.addEventListener("dragstart", function () {
+    dragged = heavyrain;
+  });
+  iceskating.addEventListener("dragstart", function () {
+    dragged = iceskating;
+  });
+  jungle.addEventListener("dragstart", function () {
+    dragged = jungle;
+  });
+  kitchen.addEventListener("dragstart", function () {
+    dragged = kitchen;
+  });
+  playground.addEventListener("dragstart", function () {
+    dragged = playground;
+  });
+  rain.addEventListener("dragstart", function () {
+    dragged = rain;
+  });
+  snow.addEventListener("dragstart", function () {
+    dragged = snow;
+  });
+  stream.addEventListener("dragstart", function () {
+    dragged = stream;
+  });
+  underwater.addEventListener("dragstart", function () {
+    dragged = underwater;
+  });
+
+  document.body.addEventListener("dragover", function (event) {
+    event.preventDefault();
+  });
+
+  document.body.addEventListener("drop", function () {
+    if (dragged === airplane) {
+      airplaneHome.appendChild(airplane);
+      soundAirplane.muted = true;
+    }
+    if (dragged === bubbles) {
+      bubblesHome.appendChild(bubbles);
+      soundBubbles.muted = true;
+    }
+    if (dragged === diving) {
+      divingHome.appendChild(diving);
+      soundDiving.muted = true;
+    }
+    if (dragged === factory) {
+      factoryHome.appendChild(factory);
+      soundFactory.muted = true;
+    }
+    if (dragged === field) {
+      fieldHome.appendChild(field);
+      soundField.muted = true;
+    }
+    if (dragged === grocery) {
+      groceryHome.appendChild(grocery);
+      soundGrocery.muted = true;
+    }
+    if (dragged === heavyrain) {
+      heavyrainHome.appendChild(heavyrain);
+      soundHeavyrain.muted = true;
+    }
+    if (dragged === iceskating) {
+      iceskatingHome.appendChild(iceskating);
+      soundIceskating.muted = true;
+    }
+    if (dragged === jungle) {
+      jungleHome.appendChild(jungle);
+      soundJungle.muted = true;
+    }
+    if (dragged === kitchen) {
+      kitchenHome.appendChild(kitchen);
+      soundKitchen.muted = true;
+    }
+    if (dragged === playground) {
+      playgroundHome.appendChild(playground);
+      soundPlayground.muted = true;
+    }
+    if (dragged === rain) {
+      rainHome.appendChild(rain);
+      soundRain.muted = true;
+    }
+    if (dragged === snow) {
+      snowHome.appendChild(snow);
+      soundSnow.muted = true;
+    }
+    if (dragged === stream) {
+      streamHome.appendChild(stream);
+      soundStream.muted = true;
+    }
+    if (dragged === underwater) {
+      underwaterHome.appendChild(underwater);
+      soundUnderwater.muted = true;
+    }
+  });
+
+  dropzone.addEventListener("drop", function (event) {
+    event.stopPropagation();
+    dropzone.appendChild(dragged);
+
+    if (dragged === airplane) {
+      soundAirplane.currentTime = 0;
+      soundAirplane.play();
+    }
+    if (dragged === bubbles) {
+      soundBubbles.currentTime = 0;
+      soundBubbles.play();
+    }
+    if (dragged === diving) {
+      soundDiving.currentTime = 0;
+      soundDiving.play();
+    }
+    if (dragged === factory) {
+      soundFactory.currentTime = 0;
+      soundFactory.play();
+    }
+    if (dragged === field) {
+      soundField.currentTime = 0;
+      soundField.play();
+    }
+    if (dragged === grocery) {
+      soundGrocery.currentTime = 0;
+      soundGrocery.play();
+    }
+    if (dragged === heavyrain) {
+      soundHeavyrain.currentTime = 0;
+      soundHeavyrain.play();
+    }
+    if (dragged === iceskating) {
+      soundIceskating.currentTime = 0;
+      soundIceskating.play();
+    }
+    if (dragged === jungle) {
+      soundJungle.currentTime = 0;
+      soundJungle.play();
+    }
+    if (dragged === kitchen) {
+      soundKitchen.currentTime = 0;
+      soundKitchen.play();
+    }
+    if (dragged === playground) {
+      soundPlayground.currentTime = 0;
+      soundPlayground.play();
+    }
+    if (dragged === rain) {
+      soundRain.currentTime = 0;
+      soundRain.play();
+    }
+    if (dragged === snow) {
+      soundSnow.currentTime = 0;
+      soundSnow.play();
+    }
+    if (dragged === stream) {
+      soundStream.currentTime = 0;
+      soundStream.play();
+    }
+    if (dragged === underwater) {
+      soundUnderwater.currentTime = 0;
+      soundUnderwater.play();
+    }
+  });
+</script>
+
+</script>
+</body>
+</html>

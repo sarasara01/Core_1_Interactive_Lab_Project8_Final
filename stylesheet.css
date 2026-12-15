@@ -1,0 +1,248 @@
+  #drop-zone {
+    margin-top: 125px;
+    width: 40vh;
+    height: 20vh;
+    border: 2px dashed #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 50px;
+  }
+
+p {
+  padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-family: "consolas", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-family: "consolas", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#imagegridheader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  margin: 5vh;
+  background: rgb(238, 238, 238);
+  align-items: center;
+  align-content: center;
+  gap: 10px;
+  margin-top: 40px;
+  padding: 40px;
+}
+
+#draggingimage1 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;
+  cursor: grab;
+}
+
+#draggingimage2 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;
+  cursor: grab;
+}
+#draggingimage3 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;
+    cursor: grab;
+}
+#draggingimage4 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage5 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage6 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage7 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage8 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage9 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage10 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage11 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage12 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage13 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage14 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage15 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage16 {
+  background-color: lightgrey;
+  border-color: 2px solid black;
+  padding: 10px;
+  height: auto;
+  width: 50%;  cursor: grab;
+}
+#draggingimage1:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage2:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage3:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage4:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage5:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage5:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage7:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage8:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage9:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage10:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage11:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage12:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage13:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage14:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage15:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+#draggingimage16:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+
+#header {
+    padding: 100px;
+    margin-left: 35vh;
+    margin-right: 35vh;
+    margin-top: 25vh;
+    align-items: center;
+    justify-content: center;
+    font-family: "consolas", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    opacity: 80%;
+    position: absolute;
+    z-index: 3;
+    background: #292929;
+}
+#intro {
+  opacity: 100%;
+  font-size: large;
+  color: white;
+  text-align: right;
+}
+#welcome {
+  font-size: larger;
+  color: white;
+}
+#closebutton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "consolas", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: large;
+    cursor: pointer;
+}
+#closebutton:hover {
+  transform: scale(0.9);
+}
